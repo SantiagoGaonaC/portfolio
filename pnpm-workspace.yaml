@@ -2,3 +2,8 @@ allowBuilds:
   core-js: false
   esbuild: true
   sharp: true
+overrides:
+  cross-spawn@<7.1.1: ^7.1.1
+  path-to-regexp@<6.3.0: ^6.3.0
+  css-what@<8.1.0: ^8.1.0
+  "@mapbox/node-pre-gyp>tar": ^8.0.2
