@@ -27,8 +27,8 @@ importers:
         specifier: ^26.6.12
         version: 26.6.12
       '@vercel/analytics':
-        specifier: ^1.6.1
-        version: 1.6.1(svelte@5.61.1(@typescript-eslint/types@8.76.0))
+        specifier: ^2.0.1
+        version: 2.0.1(svelte@5.61.1(@typescript-eslint/types@8.76.0))
       astro:
         specifier: 7.5.2
         version: 7.5.2(@types/node@26.6.12)(@typescript-eslint/types@8.76.0)(@vercel/functions@3.13.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
@@ -42,8 +42,8 @@ importers:
         specifier: ^4.3.5
         version: 4.3.5
       tailwindcss-animated:
-        specifier: ^1.1.2
-        version: 1.1.2(tailwindcss@4.3.5)
+        specifier: ^2.1.0
+        version: 2.1.0(tailwindcss@4.3.5)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -1492,32 +1492,6 @@ packages:
   '@ungap/structured-clone@1.4.0':
     resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==}
 
-  '@vercel/analytics@1.6.1':
-    resolution: {integrity: sha512-oH9He/bEM+6oKlv3chWuOOcp8Y6fo6/PSro8hEkgCW3pu9/OiCXiUpRUogDh3Fs3LH2sosDrx8CxeOLBEE+afg==}
-    peerDependencies:
-      '@remix-run/react': ^2
-      '@sveltejs/kit': ^1 || ^2
-      next: '>= 13'
-      react: ^18 || ^19 || ^19.0.0-rc
-      svelte: '>= 4'
-      vue: ^3
-      vue-router: ^4
-    peerDependenciesMeta:
-      '@remix-run/react':
-        optional: true
-      '@sveltejs/kit':
-        optional: true
-      next:
-        optional: true
-      react:
-        optional: true
-      svelte:
-        optional: true
-      vue:
-        optional: true
-      vue-router:
-        optional: true
-
   '@vercel/analytics@2.0.1':
     resolution: {integrity: sha512-MTQG6V9qQrt1tsDeF+2Uoo5aPjqbVPys1xvnIftXSJYG2SrwXRHnqEvVoYID7BTruDz4lCd2Z7rM1BdkUehk2g==}
     peerDependencies:
@@ -2763,10 +2737,10 @@ packages:
     resolution: {integrity: sha512-U+/AXT6LWsxnj2vz9HeUuPWBNgdWxjyIEjEPdbJARC9txmgPzo2VEdqnFo4hHaNyMPtycyVJrSaQYeQv/PoyyA==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  tailwindcss-animated@1.1.2:
-    resolution: {integrity: sha512-SI4owS5ojserhgEYIZA/uFVdNjU2GMB2P3sjtjmFA52VxoUi+Hht6oR5+RdT+CxrX9cNNYEa+vbTWHvN9zbj3w==}
+  tailwindcss-animated@2.1.0:
+    resolution: {integrity: sha512-KUTVvcH2YQz0W8CT6QT3zz3UdqPmvLAja/KIDqY2lmvmurKPy3g+amIWenWjEaqoo3mjycuvGhYWFuegnSsCAQ==}
     peerDependencies:
-      tailwindcss: '>=3.1.0'
+      tailwindcss: '>=3.1.0 || >=4.0.0'
 
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
@@ -4389,10 +4363,6 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@vercel/analytics@1.6.1(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
-    optionalDependencies:
-      svelte: 5.61.1(@typescript-eslint/types@8.76.0)
-
   '@vercel/analytics@2.0.1(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
     optionalDependencies:
       svelte: 5.61.1(@typescript-eslint/types@8.76.0)
@@ -5774,7 +5744,7 @@ snapshots:
       '@dual-bundle/import-meta-resolve': 4.2.1
       '@pkgr/core': 0.3.6
 
-  tailwindcss-animated@1.1.2(tailwindcss@4.3.5):
+  tailwindcss-animated@2.1.0(tailwindcss@4.3.5):
     dependencies:
       tailwindcss: 4.3.5
 
