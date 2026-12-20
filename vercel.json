@@ -1,0 +1,8 @@
+{
+	"headers": [
+		{
+			"source": "/(java|python|web|MincTic-General)\\.pdf",
+			"headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+		}
+	]
+}
