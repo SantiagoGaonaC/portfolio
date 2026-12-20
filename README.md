@@ -4,7 +4,7 @@ Personal portfolio built with Astro, Svelte, and Tailwind CSS.
 
 ## Getting started
 
-Use Node 24 from `.nvmrc` before running pnpm commands to avoid engine warnings.
+Use Node 26 from `.nvmrc` before running pnpm commands to avoid engine warnings.
 
 ```bash
 nvm use
